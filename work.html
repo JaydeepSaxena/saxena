@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Work — Jaydeep Saxena</title>
+<meta name="description" content="Case studies: construction company websites and a railway service app and website, designed by Jaydeep Saxena.">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="progress-bar"></div>
+<div class="cursor-ring" aria-hidden="true"></div>
+
+<header class="site-header">
+  <a href="index.html" class="logo">Jaydeep Saxena</a>
+  <nav class="site-nav" aria-label="Primary">
+    <a href="index.html">Home</a>
+    <a href="work.html" aria-current="page">Work</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+  <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<div class="mobile-menu" aria-hidden="true">
+  <a href="index.html">Home</a>
+  <a href="work.html">Work</a>
+  <a href="about.html">About</a>
+  <a href="contact.html">Contact</a>
+</div>
+
+<main>
+  <p class="page-tag">Page 02 / 04 — Work</p>
+
+  <article class="case" id="construction">
+    <div class="case__grid">
+      <div class="case__body reveal">
+        <p class="case__eyebrow">01 — Construction</p>
+        <h2 class="case__title">Construction company sites</h2>
+        <p class="case__desc">
+          Four websites built for construction and contracting firms. Each
+          one had two audiences at once: someone standing on a job site
+          checking a phone for contact details, and someone at a desk
+          deciding whether to sign a contract. I designed the information
+          architecture, the visual system, and the responsive layouts for
+          all four, using a shared component set so each site could be
+          built faster without the series looking identical.
+        </p>
+        <dl class="case__stats">
+          <div><dt>Scope</dt><dd>UX, visual design, build</dd></div>
+          <div><dt>Sites</dt><dd>4</dd></div>
+          <div><dt>Tools</dt><dd>Figma, HTML/CSS</dd></div>
+        </dl>
+      </div>
+      <div class="case__visual reveal" data-tilt>
+        <svg viewBox="0 0 320 240" class="case__svg">
+          <rect x="20" y="130" width="60" height="90" class="c-shape c-shape--signal"/>
+          <rect x="100" y="90" width="55" height="130" class="c-shape c-shape--mint"/>
+          <rect x="175" y="50" width="75" height="170" class="c-shape c-shape--signal"/>
+          <line x1="15" y1="225" x2="270" y2="225" class="c-line"/>
+        </svg>
+      </div>
+    </div>
+  </article>
+
+  <div class="route-divider">
+    <svg viewBox="0 0 1000 40" preserveAspectRatio="none">
+      <path d="M 0 20 Q 250 0 500 20 T 1000 20" class="route-line"/>
+    </svg>
+  </div>
+
+  <article class="case case--reverse" id="railway">
+    <div class="case__grid">
+      <div class="case__body reveal">
+        <p class="case__eyebrow">02 — Railway</p>
+        <h2 class="case__title">Railway service — app &amp; website</h2>
+        <p class="case__desc">
+          End-to-end design for a railway service across two surfaces: a
+          booking and journey-tracking app, and the public website used for
+          route information, schedules, and support. The two needed to feel
+          like one system — same type scale, same status colours for delays
+          and confirmations — while each was laid out for how people
+          actually use it: the app for a quick check before boarding, the
+          site for planning a trip in advance.
+        </p>
+        <dl class="case__stats">
+          <div><dt>Scope</dt><dd>UX research, UI, system</dd></div>
+          <div><dt>Surfaces</dt><dd>App + website</dd></div>
+          <div><dt>Tools</dt><dd>Figma, prototyping</dd></div>
+        </dl>
+      </div>
+      <div class="case__visual reveal" data-tilt>
+        <svg viewBox="0 0 320 240" class="case__svg">
+          <line x1="20" y1="130" x2="300" y2="130" class="c-line"/>
+          <circle cx="70" cy="130" r="13" class="c-shape--fill-signal"/>
+          <circle cx="160" cy="130" r="13" class="c-shape--fill-mint"/>
+          <circle cx="250" cy="130" r="13" class="c-shape--fill-signal"/>
+          <rect x="120" y="55" width="80" height="50" rx="8" class="c-shape c-shape--mint"/>
+          <line x1="160" y1="105" x2="160" y2="117" class="c-line"/>
+        </svg>
+      </div>
+    </div>
+  </article>
+</main>
+
+<footer class="site-footer">
+  <span>Jaydeep Saxena — UI/UX Designer, Ahmedabad</span>
+  <span><a href="mailto:kuldeepsaxenaks814@gmail.com" class="ripple-el">Email</a> · <a href="https://github.com/JaydeepSaxena" target="_blank" rel="noopener" class="ripple-el">GitHub</a></span>
+  <span>© <span id="year-stamp">2026</span></span>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
