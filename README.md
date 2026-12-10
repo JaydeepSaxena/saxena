@@ -67,3 +67,13 @@ fonts are CSS variables at the top of `style.css` under `:root`.
 Because this is a real multipage site (not one HTML file), all files
 must be uploaded together and kept in the same folder — the pages link
 to each other by relative filename (`work.html`, `about.html`, etc).
+
+## Portfolio context
+
+A personal portfolio design iteration. The featured work represents design concepts; this repository is not evidence of production client deployments.
+
+## Professional links
+
+- [GitHub](https://github.com/JaydeepSaxena)
+- [LinkedIn](https://www.linkedin.com/in/jaydeepsaxena/)
+- [Main portfolio repository](https://github.com/JaydeepSaxena/jaydeepsaxena.github.io)
